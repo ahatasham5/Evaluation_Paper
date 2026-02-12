@@ -1,0 +1,7 @@
+{
+  "name": "EduGrade AI - Exam Evaluator",
+  "description": "An AI-powered application that extracts text from student exam scripts, aligns them with a model answer key, and provides a detailed evaluation and grading report.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
